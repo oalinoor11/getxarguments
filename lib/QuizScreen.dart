@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:quizlogic/AppRoutes.dart';
 
 class QuizScreen extends StatefulWidget {
   const QuizScreen({super.key});
@@ -67,7 +69,7 @@ class _QuizScreenState extends State<QuizScreen> {
         selectedAnswerIndex = null;
       });
     } else {
-      showResultDialog();
+      Get.toNamed(AppRoutes.RESULTSCREEN, arguments: score);
     }
   }
 
